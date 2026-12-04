@@ -1,13 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  Tệp sitemap.xml chuẩn SEO cho website DR KING CLINIC & DR KING PHARMA
-  Đặt tệp này ở thư mục gốc (cùng cấp với index.html và robots.txt) trên Netlify.
-  Lưu ý: Vì website là dạng 1 trang (One-Page), Google chỉ cần lập chỉ mục URL chính (không dùng dấu #).
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Trang chủ chính thức của DR KING CLINIC & DR KING PHARMA trên GitHub Pages -->
   <url>
-    <loc>https://drkingclinic.netlify.app/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://duyddt.github.io/drkingclinic/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>

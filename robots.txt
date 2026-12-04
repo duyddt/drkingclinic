@@ -1,11 +1,11 @@
 # ==============================================================================
 # Tệp robots.txt cho website DR KING CLINIC & DR KING PHARMA
-# Đặt tệp này ở thư mục gốc (cùng cấp với index.html) trên Netlify.
+# Đặt tệp này ở thư mục gốc của repository (cùng cấp với index.html).
 # ==============================================================================
 
 # Cho phép tất cả các công cụ tìm kiếm (Googlebot, Bingbot, v.v.) lập chỉ mục toàn bộ trang web
 User-agent: *
 Allow: /
 
-# Khai báo đường dẫn tới tệp sitemap.xml
-Sitemap: https://drkingclinic.netlify.app/sitemap.xml
+# Khai báo đường dẫn tới tệp sitemap.xml trên GitHub Pages
+Sitemap: https://duyddt.github.io/drkingclinic/sitemap.xml
